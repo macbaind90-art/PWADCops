@@ -1,0 +1,5 @@
+v2.7.7 QA notes
+- Fixed schedule color assignment for newly added schedule employees.
+- Replaced hash fallback color logic with section-aware unique color assignment.
+- Kept existing original schedule colors where defined.
+- JavaScript syntax check passed.
