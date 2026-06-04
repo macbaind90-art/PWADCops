@@ -1,0 +1,10 @@
+PWADC Security Operations Suite v2.7.6 Clean Build Kit
+
+Cleanup performed:
+- Removed temporary check*.js validation files.
+- Removed temporary extracted script files.
+- Removed old QA audit notes more than one version old.
+- Kept QA_AUDIT_NOTES_v2_7_5.txt and QA_AUDIT_NOTES_v2_7_6.txt only.
+- App code was not changed in this cleanup package.
+
+The check*.js files were temporary JavaScript syntax/render validation files used while generating patches. They are not required for GitHub Actions, the EXE, or runtime operation.
